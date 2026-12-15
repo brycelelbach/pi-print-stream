@@ -15,11 +15,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/robobryce/pi-print-stream.git"
+    "url": "git+https://github.com/brycelelbach/pi-print-stream.git"
   },
-  "homepage": "https://github.com/robobryce/pi-print-stream#readme",
+  "homepage": "https://github.com/brycelelbach/pi-print-stream#readme",
   "bugs": {
-    "url": "https://github.com/robobryce/pi-print-stream/issues"
+    "url": "https://github.com/brycelelbach/pi-print-stream/issues"
   },
   "keywords": [
     "pi-package",
